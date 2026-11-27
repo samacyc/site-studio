@@ -12,12 +12,12 @@ Every site carries its own design DNA as JSON (`<script id="design-metadata">`).
 
 ```bash
 # for you, in every project:
-cp -r site-studio ~/.claude/skills/
-# or for one repo, shared via git:
-cp -r site-studio <repo>/.claude/skills/
+git clone https://github.com/samacyc/site-studio ~/.claude/skills/site-studio
+# update later:
+git -C ~/.claude/skills/site-studio pull
 ```
 
-**claude.ai / Claude desktop app:** zip the folder, then go to **Settings → Capabilities → Skills → Upload**. Code execution must be on.
+**claude.ai / Claude desktop app:** download the repo as a ZIP (**Code → Download ZIP**), then upload it in the Skills section of Settings. Code execution must be on.
 
 **Optional (recommended), for render-based QA:**
 
